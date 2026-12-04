@@ -1,7 +1,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}body{margin:0;background:#f7f6f1;color:#343b34;font-family:'Noto Sans JP',sans-serif;font-weight:300}
 :root{--sage:#aeb9a6;--dark:#788875;--line:#d9ddd3;--serif:'Questrial',sans-serif}
-a{color:inherit;text-decoration:none}header{height:76px;padding:0 7vw;display:flex;align-items:center;justify-content:space-between;position:absolute;inset:0 0 auto;z-index:5}
+a{color:inherit;text-decoration:none}header{background:#f7f6f1;position:fixed;height:76px;padding:0 7vw;display:flex;align-items:center;justify-content:space-between;position:absolute;inset:0 0 auto;z-index:5}
 .logo{font:1rem var(--serif);letter-spacing:.13em}
 .logo b{color:var(--dark);font-weight:400}nav{display:flex;gap:clamp(14px,2.5vw,36px)}
 nav a,footer small,footer>a:last-child{font:.62rem var(--serif);letter-spacing:.15em}
