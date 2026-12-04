@@ -14,7 +14,7 @@ h1 em,.closing h2 em{color:var(--dark);font-style:normal}
 .names b,.signature b{color:var(--dark);padding:0 10px}
 .hero-slideshow {
   position:absolute;
-  width: 58%;
+  width: 75%;
   height: 90%;
   overflow: hidden;
   right:-2%;
