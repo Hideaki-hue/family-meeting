@@ -13,3 +13,19 @@ document.addEventListener('DOMContentLoaded', () => {
 
   setInterval(nextSlide, 5500);
 });
+
+let balloon = document.getElementById("balloon");
+
+balloon.addEventListener("click", () => {
+  let leo = document.createElement("img");
+
+  leo.src = "assets/Leo.png";
+  leo.className = "switch-image";
+  leo.style.cursor = "pointer";
+
+  leo.addEventListener("click", () => {
+    leo.replaceWith(balloon);
+  });
+
+  balloon.replaceWith(leo);
+});
